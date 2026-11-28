@@ -1,5 +1,5 @@
 context:
-  version: "1.6.5"
+  version: "1.7.0"
 
 package:
   name: sqlit-tui
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/s/sqlit-tui/sqlit_tui-${{ version }}.tar.gz
-    sha256: 5c842c47ac9e6e66a6bbd6bf8e279d1b5f7df1c5ab10980ce25c1f3aaa7af0ee
+    sha256: 6d899c02aeded27b7505716c4d5a08ec615996b18d3875b4d515e29ebe726aca
 
 build:
   number: 0
